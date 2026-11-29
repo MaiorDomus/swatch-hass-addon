@@ -1,5 +1,10 @@
 # Versions
 
+## 3.2.33-local
+
+Pull in latest swatch changes: gesture zones can have their own
+`active_entities`, so a zone is only checked while someone is in it.
+
 ## 3.2.32-local
 
 Pull in latest swatch changes: voice satellites send unchanged audio
