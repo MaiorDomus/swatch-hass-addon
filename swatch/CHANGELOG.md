@@ -1,5 +1,13 @@
 # Versions
 
+## 3.2.32-local
+
+Pull in latest swatch changes: voice satellites send unchanged audio
+settings with each run (Home Assistant 2026.12 otherwise turns the mic
+volume to 0), and can start a run from a held hand gesture (`gesture`,
+MediaPipe on the camera's video). Dockerfile: installs mediapipe with
+`--no-deps` and libegl1/libgles2.
+
 ## 3.2.31-local
 
 Pull in latest swatch changes (voice satellites support Home Assistant
