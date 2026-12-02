@@ -1,5 +1,13 @@
 # Versions
 
+## 3.2.34-local
+
+Pull in latest swatch changes: voice satellites support Home Assistant
+2026.12's wake word verification (Labs: Next-generation voice). When Home
+Assistant asks for it, each detection sends the wake word's audio along and
+the run waits for Home Assistant to accept or reject it (`wake_word_audio`,
+on by default). Needs aioesphomeapi 46.28+.
+
 ## 3.2.33-local
 
 Pull in latest swatch changes: gesture zones can have their own
