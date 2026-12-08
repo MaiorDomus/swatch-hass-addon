@@ -1,5 +1,10 @@
 # Versions
 
+## 3.2.36-local
+
+Pull in latest swatch changes: `brightness_fallback.min_brightness` is optional;
+without it a zone only reports the measured `brightness`.
+
 ## 3.2.35-local
 
 Pull in latest swatch changes: zones can set `brightness_fallback` (a region of
