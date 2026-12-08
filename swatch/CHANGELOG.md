@@ -1,5 +1,12 @@
 # Versions
 
+## 3.2.35-local
+
+Pull in latest swatch changes: zones can set `brightness_fallback` (a region of
+the frame and a `min_brightness`), so an object counts as present when its
+color match fails but that region is bright enough, e.g. a light hidden behind
+something while its glow stays visible.
+
 ## 3.2.34-local
 
 Pull in latest swatch changes: voice satellites support Home Assistant
